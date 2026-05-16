@@ -29,3 +29,28 @@ button {
     padding: 10px 20px;
     cursor: pointer;
 }
+li {
+    background: #eeeeee;
+    margin-top: 10px;
+    padding: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 5px;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+li button {
+    background: red;
+    color: white;
+    border: none;
+
+    padding: 5px 10px;
+    border-radius: 5px;
+}
